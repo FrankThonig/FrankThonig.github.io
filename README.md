@@ -2,7 +2,7 @@
 
 ### Entwickler für Software-Testautomatisierung
 **Freiberufler**  
-**Dresden, Deutschland**
+**Leipzig, Deutschland**
 
 ### Kontakt
 
